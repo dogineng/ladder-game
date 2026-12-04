@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none">
+  <defs>
+    <radialGradient id="burstGlow" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#FB923C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hornLeft" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="hornRight" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="trophyGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="45%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Radial celebration glow -->
+  <circle cx="160" cy="108" r="92" fill="url(#burstGlow)"/>
+
+  <!-- Radiating fanfare beams -->
+  <g stroke="#FBBF24" stroke-width="3" stroke-linecap="round" opacity="0.75">
+    <line x1="160" y1="16" x2="160" y2="34"/>
+    <line x1="92" y1="34" x2="104" y2="48"/>
+    <line x1="228" y1="34" x2="216" y2="48"/>
+    <line x1="56" y1="74" x2="74" y2="80"/>
+    <line x1="264" y1="74" x2="246" y2="80"/>
+  </g>
+
+  <!-- Left Party Popper / Fanfare Horn -->
+  <g transform="translate(36, 98) rotate(-18)">
+    <path d="M12 64 L54 14 L76 48 Z" fill="url(#hornLeft)" stroke="#312E81" stroke-width="2.5" stroke-linejoin="round"/>
+    <ellipse cx="65" cy="31" rx="7" ry="20" transform="rotate(-32 65 31)" fill="#FEF08A" stroke="#312E81" stroke-width="2.5"/>
+    <path d="M25 48 L42 61 M36 36 L55 51" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- Right Party Popper / Fanfare Horn -->
+  <g transform="translate(284, 98) scale(-1, 1) rotate(-18)">
+    <path d="M12 64 L54 14 L76 48 Z" fill="url(#hornRight)" stroke="#064E3B" stroke-width="2.5" stroke-linejoin="round"/>
+    <ellipse cx="65" cy="31" rx="7" ry="20" transform="rotate(-32 65 31)" fill="#FEF08A" stroke="#064E3B" stroke-width="2.5"/>
+    <path d="M25 48 L42 61 M36 36 L55 51" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- Center Celebration Trophy / Medal -->
+  <g transform="translate(120, 56)">
+    <!-- Handles -->
+    <path d="M18 22 C4 22, 4 46, 20 48" fill="none" stroke="#D97706" stroke-width="5" stroke-linecap="round"/>
+    <path d="M62 22 C76 22, 76 46, 60 48" fill="none" stroke="#D97706" stroke-width="5" stroke-linecap="round"/>
+    <!-- Cup -->
+    <path d="M16 14 H64 V40 C64 56, 52 66, 40 66 C28 66, 16 56, 16 40 Z" fill="url(#trophyGold)" stroke="#B45309" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Shine -->
+    <path d="M24 22 V38 C24 46, 28 52, 33 55" fill="none" stroke="#FEF9C3" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Stem & Base -->
+    <rect x="35" y="66" width="10" height="16" fill="#D97706"/>
+    <rect x="24" y="82" width="32" height="9" rx="4" fill="#92400E"/>
+    <rect x="18" y="90" width="44" height="8" rx="4" fill="#78350F"/>
+    <!-- Star inside trophy -->
+    <path d="M40 24 L43.6 31.3 L51.6 32.5 L45.8 38.1 L47.2 46 L40 42.3 L32.8 46 L34.2 38.1 L28.4 32.5 L36.4 31.3 Z" fill="#FFFFFF" opacity="0.92"/>
+  </g>
+
+  <!-- Confetti Ribbons & Sparkles -->
+  <path d="M84 82 Q98 54 116 64" stroke="#EC4899" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M236 82 Q222 54 204 64" stroke="#10B981" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M110 38 Q126 22 140 36" stroke="#6366F1" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M210 38 Q194 22 180 36" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Stars -->
+  <path d="M160 36 L163 43 L170 44 L165 49 L166 56 L160 52.5 L154 56 L155 49 L150 44 L157 43 Z" fill="#FACC15" stroke="#CA8A04" stroke-width="1.2"/>
+  <path d="M74 52 L76 57 L81 58 L77.5 61.5 L78.5 66.5 L74 64 L69.5 66.5 L70.5 61.5 L67 58 L72 57 Z" fill="#F43F5E"/>
+  <path d="M246 52 L248 57 L253 58 L249.5 61.5 L250.5 66.5 L246 64 L241.5 66.5 L242.5 61.5 L239 58 L244 57 Z" fill="#3B82F6"/>
+
+  <!-- Floating Dots -->
+  <circle cx="102" cy="108" r="4.5" fill="#EC4899"/>
+  <circle cx="218" cy="108" r="4.5" fill="#10B981"/>
+  <circle cx="128" cy="22" r="3.5" fill="#38BDF8"/>
+  <circle cx="192" cy="22" r="3.5" fill="#FB7185"/>
+  <rect x="64" y="106" width="8" height="8" rx="2" transform="rotate(24 64 106)" fill="#F59E0B"/>
+  <rect x="248" y="106" width="8" height="8" rx="2" transform="rotate(-24 248 106)" fill="#6366F1"/>
+</svg>
